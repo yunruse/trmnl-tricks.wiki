@@ -10,24 +10,6 @@ Here are a whole bunch of tips for [TRMNL](https://usetrmnl.com) plugin creation
 
 Any and all feedback, suggestions or errors - please [open an issue](https://github.com/yunruse/trmnl-tricks/issues/new)!
 
-## Table of contents
-
-- [Plugin metadata](#plugin-metadata)
-  - [FYI: Developer Edition is per device!](#fyi-developer-edition-is-per-device)
-  - [Using form variables in plugin settings](#using-form-variables-in-plugin-settings), as defined in [custom forms](https://help.usetrmnl.com/en/articles/10513740-custom-plugin-form-builder)
-  - [Adding custom HTML to forms](#adding-custom-html-to-forms) (_thanks to datacompboy_)
-  - [Forking an official plugin](#forking-an-official-plugin)
-  - [Sending data to a webhook](#sending-data-to-a-webhook)
-  - [Webhook data limits (and tricks to squeeze more data out)](#webhook-data-limits-and-tricks-to-squeeze-more-data-out)
-- [Liquid rendering](#liquid-rendering)
-  - [Sending variables to JavaScript](#sending-variables-to-javascript)
-  - [A whistlestop tour of Liquid filters and operators](#a-whistlestop-tour-of-liquid-filters-and-operators)
-  - [Widget height and width](#widget-height-and-width)
-- [TRMNL Framework](#trmnl-framework)
-  - [Rotated `.item` indexes](#rotated-item-indexes)
-  - [Clamp on the word, not the letter](#clamp-on-the-word-not-the-letter)
-  - [QR codes](#qr-codes)
-
 ## Plugin metadata
 
 ### FYI: Developer Edition is per device!
